@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this repository."
+title: "Study-grouped explainable machine learning of AM fatigue life: analysis code"
+authors:
+  - family-names: "Islam"
+    given-names: "Md. Aminul"
+    orcid: "https://orcid.org/0009-0002-5753-791X"
+    affiliation: "Materials Science and Engineering Department, Tuskegee University"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"
+repository-code: "https://github.com/aminulislam1992/AM-Fatigue-Explainable-ML"
+keywords:
+  - additive manufacturing
+  - fatigue life prediction
+  - explainable machine learning
+  - SHAP
+  - data leakage
+  - conformal prediction
+references:
+  - type: data
+    title: "FatigueData-AM2022"
+    authors:
+      - family-names: "Zhang"
+        given-names: "Zian"
+      - family-names: "Xu"
+        given-names: "Zhiping"
+    doi: "10.6084/m9.figshare.22337629"
+  - type: article
+    title: "Fatigue database of additively manufactured alloys"
+    authors:
+      - family-names: "Zhang"
+        given-names: "Zian"
+      - family-names: "Xu"
+        given-names: "Zhiping"
+    journal: "Scientific Data"
+    volume: 10
+    start: 249
+    year: 2023
+    doi: "10.1038/s41597-023-02150-x"
